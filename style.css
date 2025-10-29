@@ -1,0 +1,411 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  max-width: 100%;
+  max-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* section 1 start css */
+
+.contenar1 {
+  background-image: url(house.jpg);
+  padding: 20px;
+
+  object-fit: cover;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+.contenar1 h1 {
+  font-size: 5rem;
+  width: 800px;
+  letter-spacing: 3px;
+  margin-top: 90px;
+  font-weight: 600;
+}
+.contenar1 p {
+  font-size: 2rem;
+  width: 600px;
+  margin-top: 30px;
+}
+.contenar1 button {
+  margin-top: 20px;
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* section 1 end css */
+
+/* section 2 start css */
+.contenar2 {
+  display: flex;
+  /* justify-content: space-between; */
+  padding: 20px;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+.about p {
+  width: 350px;
+  margin-top: 20px;
+  color: black;
+  text-align: left;
+}
+.contenar2 button {
+  background-color: blueviolet;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  margin-top: 35px;
+  cursor: pointer;
+}
+.contenar2 .image1 img {
+  width: 400px;
+}
+/* section 2 end css */
+
+/* section 3 start css */
+.contenar3 {
+  display: flex;
+  margin: 20px;
+  justify-content: space-around;
+}
+.contenar3 .image2 img {
+  width: 300px;
+  height: 300px;
+}
+.image2 {
+  display: flex;
+  gap: 30px;
+  margin-top: 10%;
+}
+.contenar3 .card1 h3 {
+  width: 400px;
+}
+
+/* section 3 end css */
+
+/* section 4 start  css */
+.contenar4 {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+.contenar4 .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.contenar4 .card p {
+  width: 390px;
+  margin-top: 30px;
+  color: black;
+  text-align: left;
+}
+.contenar4 .card h2 {
+  font-size: 2rem;
+}
+.image4 img {
+  width: 700px;
+}
+.contenar4 button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: blue;
+  color: #fff;
+  border: none;
+  width: 150px;
+}
+
+/* section 4 end css */
+
+/* section 5 start css */
+.contenar5 {
+  background-image: url(house.jpg);
+  object-fit: cover;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+}
+.contenar51 {
+  display: flex;
+  justify-content: space-around;
+}
+.ser {
+  text-align: center;
+  padding: 20px;
+}
+.image5 img {
+  width: 300px;
+  height: 200px;
+}
+.contenar51 .image5 {
+  width: 300px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.image5 h3 {
+  margin-top: 20px;
+}
+.image5 p {
+  width: 200px;
+  color: black;
+  padding: 10px;
+  justify-content: none;
+}
+
+/* section 5 end css */
+
+/* section 6 start css */
+.contenar6 {
+  padding: 20px;
+}
+.contenar61 {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.contenar6 h3 {
+  padding: 20px;
+  text-align: center;
+  font-size: 2rem;
+}
+.contenar61 .card1 {
+  background-color: blue;
+  width: 250px;
+}
+.contenar61 .card1 h4,
+p {
+  color: #ffffff;
+  text-align: center;
+  margin-top: 10px;
+}
+.contenar61 .card1 img {
+  width: 250px;
+  height: 250px;
+}
+
+/* sectin 6 end css */
+
+/* sectin 7 start css */
+.contenar7 {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 20px;
+}
+.card-clients2 h5 {
+  width: 400px;
+  margin-top: 20px;
+  letter-spacing: 1px;
+}
+.card-clients2 h6 {
+  margin-top: 10px;
+  color: blue;
+}
+
+.card-clients h2 {
+  font-size: 4rem;
+  font-weight: normal;
+}
+/* section 7 end css */
+
+/* section 8 start css */
+.contenar8 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 20px;
+  background-image: url(house.jpg);
+
+  object-fit: cover;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.contenar8 h6 {
+  width: 300px;
+  margin-top: 10px;
+}
+.contenar8 h5 {
+  margin-top: 10px;
+  color: blue;
+}
+.contenar8 h4 {
+  margin-top: 10px;
+}
+
+/* section 8 end css */
+
+/* section 9 start css */
+.contenar9 {
+  padding: 20px;
+}
+.card9 {
+  display: flex;
+  justify-content: space-around;
+}
+.card9 img {
+  width: 480px;
+}
+
+/* section 9 end css */
+
+/* section 10 start css */
+
+.contenar10 {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.card101 h6 {
+  width: 300px;
+}
+.card101 h5 {
+  color: blueviolet;
+  margin-top: 20px;
+}
+/* section 10 end css */
+
+@media (max-width: 768px) {
+  /* section 1 start */
+  .contenar1 h1 {
+    font-size: 1.5rem;
+    width: 300px;
+  }
+  .contenar1 p {
+    font-size: 1rem;
+    width: 300px;
+  }
+  .contenar1 {
+    background-position: center;
+    object-fit: cover;
+    background-size: cover;
+    padding: 20px;
+  }
+
+  /*  sectopm 1 emd */
+
+  /* section 2 start */
+  .contenar2 {
+    display: flex;
+    flex-direction: column;
+  }
+  .contenar2 .image1 img {
+    object-fit: contain;
+    object-fit: cover;
+    width: 250px;
+  }
+  /* section 2 end  */
+
+  /* section 3 start  */
+  .contenar3 {
+    display: flex;
+    flex-direction: column;
+  }
+  .contenar3 .image2 {
+    display: flex;
+    flex-direction: column;
+  }
+  .contenar3 .card1 h3 {
+    font-size: 1rem;
+    width: 300px;
+  }
+  /* section 3 end  */
+
+  /* section 4 start  */
+  .contenar4 {
+    display: flex;
+    flex-direction: column;
+  }
+  .image4 img {
+    width: 300px;
+  }
+  .contenar4 .card p {
+    width: 300px;
+  }
+  /* section 4 end  */
+
+  /* section 5 start */
+  .contenar5 {
+    object-fit: cover;
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 130vh;
+    max-width: 100%;
+  }
+
+  .contenar51 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+  }
+  .contenar51 .image5 img {
+    width: 200px;
+    height: 130px;
+  }
+  .contenar51 .image5 {
+    width: 200px;
+  }
+  /* section 5 end  */
+
+  /* section 6 start */
+  .contenar61 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* section 6 end */
+
+  /* section 7 start  */
+  .contenar7 {
+    display: flex;
+    flex-direction: column;
+  }
+  .card-clients h2 {
+    font-size: 2rem;
+  }
+  .card-clients2 h5 {
+    width: 300px;
+  }
+
+  /* section 7 end */
+
+  /* section 8 start  */
+
+  .card9 {
+    display: flex;
+    flex-direction: column;
+  }
+  .card9 img {
+    width: 300px;
+    margin-top: 20px;
+  }
+
+  /* section 8 end  */
+
+  /*  section 10 */
+  .contenar10 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* section 10 */
+}
